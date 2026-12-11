@@ -4,7 +4,7 @@ The checklist library for the Cheklst app.
 
 ## Adding a checklist
 
-1. Put a Markdown file in a category folder, for example `Travel/Packing list.md`. Each top-level folder becomes a category in the app.
+1. Put a Markdown file in a category folder, for example `Travel/Packing list.md`. Each top-level folder becomes a category in the app. A folder inside a category becomes a subcategory: `Home/Kitchen/Clean the fridge.md` shows under **Kitchen** in Home. Number subfolders (`1. Kitchen`) to set their order.
 2. Commit and push to `main`. The **Publish Cheklst library** action builds `library.json` on the `cheklst-library` branch.
 3. In the app, go to Home → **Sync with GitHub** (it also syncs on launch).
 
